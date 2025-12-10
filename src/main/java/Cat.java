@@ -1,5 +1,3 @@
-package jm.task.core.beans;
-
 public class Cat {
     private String message;
 

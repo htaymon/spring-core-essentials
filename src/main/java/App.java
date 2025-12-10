@@ -1,4 +1,3 @@
-import jm.task.core.beans.Cat;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
